@@ -2,6 +2,10 @@
 #Start Date: 11/19/2026
 #Top down Survival Game based on dead town, with Mechcanics from the long dark.
 #V0.1
+#the starting foundation, with movement, stats, and pickups.
+#you can build a fire, drink water, and eat food.
+
+#v0.2
 
 import math
 import random
